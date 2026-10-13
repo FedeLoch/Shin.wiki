@@ -18,9 +18,9 @@ Shin is a Pharo library with self-contained implementations of the main input-re
 ## Contents
 
 1. [Installation](#1-installation)
-2. [Three concepts: shrinker, oracle, grammar](#2-three-concepts-shrinker-oracle-grammar)
-3. [Shrinking strings and collections](#3-shrinking-strings-and-collections)
-4. [Shrinking structured inputs with a grammar](#4-shrinking-structured-inputs-with-a-grammar)
+2. [Shrinker, oracle and grammar](#2-three-concepts-shrinker-oracle-grammar)
+3. [Shrinking flat collections](#3-shrinking-strings-and-collections)
+4. [Shrinking structured inputs](#4-shrinking-structured-inputs-with-a-grammar)
 5. [Oracles: deciding what "still fails" means](#5-oracles-deciding-what-still-fails-means)
 
 ---
